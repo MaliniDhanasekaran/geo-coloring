@@ -1,0 +1,19 @@
+.world-map {
+  width: 100%;
+  max-width: 900px; /* keeps it from growing too large */
+  margin: 0 auto;   /* centers the map */
+  padding: 20px;
+}
+
+.map-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  cursor: pointer;
+  transition: fill 0.3s ease;
+}
+
+/* Optional hover effect for countries */
+.map-svg path:hover {
+  fill: #4f46e5; /* nice indigo shade */
+}
